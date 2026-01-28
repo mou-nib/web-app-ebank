@@ -1,0 +1,153 @@
+/* Reset et base responsive */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+/* Ajustements de taille de police responsive */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 13px;
+  }
+}
+
+/* Container fluid amélioré */
+.container-fluid {
+  padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5);
+}
+
+/* Ajustements pour petits écrans */
+@media (max-width: 576px) {
+  .container-fluid {
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+
+  .card {
+    margin: 0.5rem;
+  }
+}
+
+/* Boutons tactiles sur mobile */
+@media (hover: none) and (pointer: coarse) {
+  .btn,
+  .form-control,
+  .form-select,
+  .form-check-input {
+    min-height: 44px; /* Taille minimale recommandée pour le tactile */
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px !important; /* Empêche le zoom automatique sur iOS */
+  }
+}
+
+/* Ajustements des formulaires sur mobile */
+.form-control-lg {
+  min-height: 52px;
+}
+
+@media (max-width: 480px) {
+  .form-control-lg {
+    min-height: 48px;
+    padding: 0.5rem 0.75rem;
+  }
+}
+
+/* Amélioration des marges sur mobile */
+.mobile-margin {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .mobile-margin {
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+}
+
+/* Textes responsive */
+.responsive-text {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .responsive-text {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .responsive-text {
+    font-size: 0.85rem;
+  }
+}
+
+/* Hide/Show sur différentes tailles d'écran */
+.mobile-only {
+  display: none;
+}
+
+.desktop-only {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .mobile-only {
+    display: block;
+  }
+  .desktop-only {
+    display: none;
+  }
+}
+
+/* Animation pour les transitions */
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Loading spinner responsive */
+.spinner-border {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (max-width: 480px) {
+  .spinner-border {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+/* Ajustement des badges */
+.badge {
+  font-size: 0.75em;
+  padding: 0.35em 0.65em;
+}
+
+@media (max-width: 480px) {
+  .badge {
+    font-size: 0.7em;
+    padding: 0.3em 0.6em;
+  }
+}
